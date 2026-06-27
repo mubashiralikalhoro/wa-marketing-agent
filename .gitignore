@@ -1,0 +1,44 @@
+# ===== Secrets =====
+.env
+.env.local
+*.key
+*.pem
+
+# ===== Personal / customer data (never commit) =====
+# Real conversation logs (names, numbers, emails) — keep only the template.
+conversations/*
+!conversations/_TEMPLATE.md
+
+# Real running campaigns (business specifics) — keep only the template.
+campaigns/*
+!campaigns/_TEMPLATE.md
+
+# ===== Runtime / browser artifacts =====
+.playwright-mcp/
+scratchpad/
+*.ogg
+*.opus
+*.m4a
+*.mp3
+*.wav
+
+# Screenshots (may show real chats / QR / numbers)
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# ===== Node =====
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Runtime
+.claude/scheduled_tasks.lock
+
+# QA runs (contain customer data in evidence)
+.system-tester/
+
+# Stray QA skill copy (not part of the agent)
+skills/
+.claude/skills
